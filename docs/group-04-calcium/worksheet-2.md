@@ -15,10 +15,10 @@ If you were going to create a program for this process, what things would the pr
 
 | No. | Object | Description |
 |:---:|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
+| 1 | |Student|
+| 2 | |Registrar/Personnel|
+| 3 | |Admission Slip|
+| 4 | |Subject|
 | 5 | | |
 | 6 | | |
 | 7 | | |
