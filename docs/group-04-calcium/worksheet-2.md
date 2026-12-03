@@ -64,14 +64,15 @@ Determine how your identified objects interact with one another.
 Determine which objects can become classes in your proposed system.
 
 Not every object needs to become a class. Choose only the objects that are important to your proposed system.
-
-| No. | Class | What does it represent? |
-|:---:|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+ 
+| No. | Class       |                                   What does it represent?                                            |
+|:---:|-------------|------------------------------------------------------------------------------------------------------|
+| 1   |Student      |Represents the student who was absent, fills out the QR form, and requests an excused admission slip. |
+| 2   |Personnel    |Represents the school staff who issue, verify, and sign the slip.                                     |
+| 3   |AdmissionSlip|Represents the main digital/physical document tracking the student's absence details, reason, QR form |
+|     |             |data, and overall approval status.                                                                    |
+| 4   |Subject      |Represents the classes the student missed that require subject teacher signatures.                    |
+| 5   |SigLog       |Represents the individual sign-offs made by the Personnel during the workflow.                        |
 
 ---
 
