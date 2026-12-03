@@ -18,13 +18,8 @@ If you were going to create a program for this process, what things would the pr
 | 1 |Student|The individual filing the admission slip due to either absence, tardiness, or cutting classes|
 | 2 |Registrar/Personnel|The individual in charge of giving out and approving the admission slip of the student, and updating the system|
 | 3 |Admission Slip|The main document that needs to be filled out by the student, registrar, and involved personnel. Some necessary information to be gilled out on this document include the student's name, grade & section, offense, date of offense, reason/s, subjects involved, and signatures from concerned personnel. The excuse letter is also included to make the absence excused|
-| 4 |Subject||
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 4 |Subject|The classes the student missed that require signatures of subject teachers|
+| 5 |SigLog|Represents the individual sign=offs made by the personnel|
 
 ### Object Evaluation
 
