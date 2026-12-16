@@ -27,6 +27,8 @@ Your diagram should include:
 | Subject_Teacher | Teacher who signs the admission slip to confirm the student's admission during their subject | Needed to verify and record the student presented an approved slip for missed class |
 | Class_adviser | Teacher in charge of the section who keeps completed admission slips | Ensures completed slips are filed and tracked for the section's attendance records |
 |Registrar |School personnel who verifies the student's admission slip and provides official approval | Validates student's excuse letter and approves their return to class |
+|Student|The student who was absent, tardy, or cut class and processes the admission slip|Tracks who is requesting the slip, grade and section|
+|AdmissionSlip|Main digital document detailing offense, date, reason, subjects, and status|Serves as transaction record connecting student, the excuse, and all approvals|
 
 #### B. Explain Your Relationships
 
