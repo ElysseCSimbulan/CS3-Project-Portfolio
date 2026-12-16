@@ -37,8 +37,8 @@ Your diagram should include:
 | Relationship | Explanation |
 |---|---|
 | Inheritance | Student, Registrar, Subject_Teacher, and Class_Adviser are specialized types of Person, inheriting basic personal details |
-|  |  |
-|  |  |
+| Association | Connects Student submitting an AdmissionSlip, the Registrar approving it, the Class_Adviser filing it, and a Subject_Teacher creating a SigLog |
+| Composition | AdmissionSlip owns SigLog, a signature log entry that needs the admission slip |
 
 #### C. Overall Design Explanation
 
