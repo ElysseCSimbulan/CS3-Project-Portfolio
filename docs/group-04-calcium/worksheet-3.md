@@ -39,5 +39,5 @@ Your diagram should include:
 
 Explain briefly how your classes work together in your proposed system.
 
-<img width="930" height="595" alt="Screenshot 2026-12-16 111514" src="https://github.com/user-attachments/assets/5544c464-8d91-40c9-a0ff-577da47cb5f4" />
+<img width="927" height="567" alt="Screenshot 2026-12-16 111654" src="https://github.com/user-attachments/assets/b7646ecd-35b9-49eb-ac2b-0e94838f0b16" />
 
