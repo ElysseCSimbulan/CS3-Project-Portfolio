@@ -26,12 +26,13 @@ Your diagram should include:
 | Person | General person in school with basic personal information | Acts as a parent class so basic personal details will be inherited by other classes linked to it |
 | Subject_Teacher | Teacher who signs the admission slip to confirm the student's admission during their subject | Needed to verify and record the student presented an approved slip for missed class |
 | Class_adviser | Teacher in charge of the section who keeps completed admission slips | Ensures completed slips are filed and tracked for the section's attendance records |
+|Registrar |School personnel who verifies the student's admission slip and provides official approval | Validates student's excuse letter and approves their return to class |
 
 #### B. Explain Your Relationships
 
 | Relationship | Explanation |
 |---|---|
-|  |  |
+| Inheritance | Student, Registrar, Subject_Teacher, and Class_Adviser are specialized types of Person, inheriting basic personal details |
 |  |  |
 |  |  |
 
