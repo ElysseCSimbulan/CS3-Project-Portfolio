@@ -29,6 +29,8 @@ Your diagram should include:
 |Registrar |School personnel who verifies the student's admission slip and provides official approval | Validates student's excuse letter and approves their return to class |
 |Student|The student who was absent, tardy, or cut class and processes the admission slip|Tracks who is requesting the slip, grade and section|
 |AdmissionSlip|Main digital document detailing offense, date, reason, subjects, and status|Serves as transaction record connecting student, the excuse, and all approvals|
+|SigLog| Represents as individual sign off made by a teacher or personnel on the slip| Tracks which specific teachers have signed off and when|
+|Subject| The specific academic classes the student missed during their offense| Identifies which subject teachers are required to sign the student's admission slip|
 
 #### B. Explain Your Relationships
 
